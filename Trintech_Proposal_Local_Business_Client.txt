@@ -1,0 +1,40 @@
+==================================================
+       TRINTECH DIGITAL DEFENSE - COMMERCIAL PROPOSAL
+==================================================
+Date: 2026-07-29
+Invoice / Reference ID: TTD-20260729-01
+
+Prepared For:
+Client Name: Local Business Client
+Contact: client@business.tt
+
+Issued By:
+Trintech Digital Defense
+Specialist Cybersecurity Audits & Compliance
+Website: https://trintechdigitaldefense.github.io
+WhatsApp / Direct: +1-868-362-0679
+
+--------------------------------------------------
+[1] SCOPE OF SERVICES
+--------------------------------------------------
+Selected Service: Rapid Hacker-Exposure Assessment
+Description: Comprehensive digital perimeter check, open port risk discovery, plain-english executive risk reporting, and immediate remediation guidance designed to secure your business against unauthorized access.
+
+--------------------------------------------------
+[2] PRICING & COMMERCIAL TERMS
+--------------------------------------------------
+Service Fee: $100.00 TTD
+Payment Terms: Due upon delivery of the Executive Risk Report and Hardening Guidance.
+Accepted Payment Methods: Bank Transfer / Mobile Pay / Local Cash
+
+--------------------------------------------------
+[3] NEXT STEPS & ACCEPTANCE
+--------------------------------------------------
+To approve this assessment and initiate the audit sequence:
+1. Confirm acceptance via WhatsApp (+1-868-362-0679) or email.
+2. Provide authorized IP address or domain target.
+3. Receive your certified Trintech Digital Defense Executive Report within 24 hours.
+
+==================================================
+Confidentiality Notice: The information contained in this proposal is strictly confidential and intended solely for the use of the individual or entity named above.
+==================================================
